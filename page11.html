@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apartment Listing</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styless.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand d-flex align-items-end" href="#">
+                <img src="SCC Homes/image 713.png" alt="SCC Homes Logo" height="40" width="90">
+            </a>
+
+            <!-- Mobile Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fs-5" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fs-5" href="#">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fs-5" href="#">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fs-5" href="#">Trending Project</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fs-5" href="#">Construction</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link text-dark fs-5 d-flex align-items-center gap-1" href="#"
+                            id="locationDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="SCC Homes/map-pin.png" alt="location" height="20" width="20"> Chennai <i
+                                class="bi bi-chevron-down ms-2"></i>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="btn text-white px-3 py-2" style="background-color: #4AA8FF;">Join Venture</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb and Main Content Section -->
+    <div class="container mt-4">
+        <!-- Breadcrumb -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <p class="fw-bold mb-2 breadcrumb-style fs-4">Home / Apartments</p>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="row">
+            <div class="col-12">
+                <!-- Ready to Occupy Badge -->
+                <span class="badge bg-primary text-white" style="font-size: 0.9rem; padding: 15px 22px; margin-bottom: 0px;">Ready to Occupy</span>
+
+                <!-- Title and Price Row -->
+                <div class="d-flex justify-content-between align-items-baseline mt-0" style="margin-bottom: 0px;">
+                    <h1 class="mb-0" style="font-size: 3.2rem; font-weight: 600;">Amazing modern apartment</h1>
+                    <h2 class="mb-0" style="font-size: 3.2rem; font-weight: 600;">₹1.11 crore</h2>
+                </div>
+
+                <!-- Address and Price per sq.ft Row -->
+                <div class="d-flex justify-content-between align-items-center mt-0">
+                    <p class="text-muted mb-0 mt-0" style="font-size: 1.1rem;">98/B Anna Nagar, Chennai.</p>
+                    <p class="text-muted mb-0 mt-0" style="font-size: 1.1rem;">₹1200/sq.ft</p>
+                </div>
+            </div>
+        </div>
+    </div>
+      
+    <!-- Property Details Section -->
+    <div class="container mt-5 mb-2">
+        <div class="row">
+            <!-- Left Column: Image and Thumbnails -->
+            <div class="col-md-auto row-cols-md-auto">
+                <img src="SCC Homes/image (17).png" class="img-fluid rounded-5 mb-3" alt="Apartment Exterior">
+                <div class="d-flex justify-content-between">
+                    <img src="SCC Homes/image (18).png" class="img-fluid rounded-4" alt="Living Room"
+                        style="width: 32%;">
+                    <img src="SCC Homes/image (19).png" class="img-fluid rounded-4" alt="Kitchen"
+                        style="width: 32%;">
+                    <img src="SCC Homes/image (20).png" class="img-fluid rounded-4" alt="Dining Room"
+                        style="width: 32%;">
+                </div>
+
+                <!-- Updated Horizontal Listing Card -->
+                <div class="card mt-4 shadow-sm p-3 rounded-4">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">3 BHK, Premium Apartment, Ready to occupy project, Trending
+                            project</h5>
+                        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-3 mt-3">
+                            <div class="col d-flex align-items-start">
+                                <img src="SCC Homes/selection 1.png" alt="Size Icon" class="me-2"
+                                    style="width: 20px; height: 20px;">
+                                <span>250 - 700Sqft</span>
+                            </div>
+                            <div class="col d-flex align-items-start">
+                                <img src="SCC Homes/XMLID_3876_.png" alt="Beds Icon" class="me-2"
+                                    style="width: 20px; height: 20px;">
+                                <span>4,5 Beds</span>
+                            </div>
+                            <div class="col d-flex align-items-start">
+                                <img src="SCC Homes/bath-tub 1.png" alt="Bath Icon" class="me-2"
+                                    style="width: 20px; height: 20px;">
+                                <span>2 Bath</span>
+                            </div>
+                            <div class="col d-flex align-items-start">
+                                <img src="SCC Homes/car 1.png" alt="Car Icon" class="me-2"
+                                    style="width: 20px; height: 20px;">
+                                <span>3 Car</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Contact Agent Form -->
+            <div class="col-md-4">
+                <!-- Updated Contact Agent Form -->
+                <div class="card p-4 text-white mb-1 mt-2" style="background-color: #1A1A40; border-radius: 16px; height: 800px;">
+                    <h5 class="fw-bold mb-4">Contact agent</h5>
+                    <div class="d-flex align-items-center mb-4">
+                        <img src="SCC Homes/happy-real-estate-agent-giving-couple-keys-their-new-home.png" alt="Agent"
+                            class="rounded-circle me-3" width="50" height="50">
+                        <div>
+                            <h6 class="mb-0">Ganesh</h6>
+                            <p class="mb-0" style="font-size: 14px;">+91 9876543210</p>
+                            <a href="mailto:example@gmail.com" class="text-white"
+                                style="font-size: 14px;">example@gmail.com</a>
+                        </div>
+                    </div>
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Your name" style="border-radius: 8px;">
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Your mail"
+                                style="border-radius: 8px;">
+                        </div>
+                        <div class="mb-3">
+                            <input type="tel" class="form-control" placeholder="Your phone" style="border-radius: 8px;">
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Property Type"
+                                style="border-radius: 8px;">
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Preferred Location"
+                                style="border-radius: 8px;">
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Budget" style="border-radius: 8px;">
+                        </div>
+                        <div class="mb-4">
+                            <textarea class="form-control" placeholder="Your message" rows="9"
+                                style="border-radius: 8px;"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-50 "
+                            style="border-radius: 8px; background-color: #4AA8FF;">Send message</button>
+                    </form>
+                </div>
+
+                <!-- Advertisement Card -->
+                <img src="SCC Homes/Screenshot_2025-03-25-14-26-22-457_com.instagram.android 1.png" class="img-fluid mt-4 rounded-4" alt="Keelkattalai">
+            </div>
+        </div>
+    </div>
+
+    <!-- Property Highlights Section -->
+    <div class="container-fluid mt-5">
+        <!-- Responsive Tabs Section -->
+<div class="container mt-5">
+  <div class="property-navigation">
+    <ul class="property-nav-tabs">
+      <li class="property-nav-item">
+        <a class="property-nav-link" href="#propertyHighlights">Property Highlights</a>
+      </li>
+      <li class="property-nav-item">
+        <a class="property-nav-link" href="#propertyDetails">Property Details</a>
+      </li>
+      <li class="property-nav-item">
+        <a class="property-nav-link" href="#priceCost">Price Cost</a>
+      </li>
+      <li class="property-nav-item">
+        <a class="property-nav-link" href="#floorPlans">Floor Plans</a>
+      </li>
+      <li class="property-nav-item">
+        <a class="property-nav-link" href="#amenities">Amenities</a>
+      </li>
+      <li class="property-nav-item">
+        <a class="property-nav-link" href="#gallery">Gallery</a>
+      </li>
+      <li class="property-nav-item">
+        <a class="property-nav-link" href="#addressLandmark">Address & Landmark</a>
+      </li>
+      <li class="property-nav-item">
+        <a class="property-nav-link" href="#emiCalculator">EMI Calculator</a>
+      </li>
+      <li class="property-nav-item">
+        <a class="property-nav-link" href="#sccVerified">SCC Verified</a>
+      </li>
+    </ul>
+  </div>
+</div>
+    </div>
+
+<!--brochure-->
+<div id="priceCost" class="container my-5">
+  <div class="card shadow-sm p-4" style="border-radius: 18px;">
+    <div class="mb-1">
+      <span class="fw-semibold" style="font-size: 1.5rem;">Price Cost</span>
+    </div>
+    <div class="d-flex align-items-center justify-content-between mb-3">
+  <div>
+    <h2 class="fw-bold mb-0" style="min-width: 130px; padding: 50px 120px; font: 4em sans-serif; padding-bottom: 6px;">Project Details</h2>
+    <h4 class="fw-semibold mb-2 mt-0" style="color:#2196f3;font-weight:500; font-size: 3rem; min-width: 130px; padding: 0px 120px;">Greetings from SCC Homes</h4>
+  </div>
+  <div class="d-flex align-items-start" style="height:95%;">
+    <img src="SCC Homes/image 713.png" alt="SCC HOMES" style="height: 95%; max-height: 150px; object-fit: contain; padding-right: 70px;">
+  </div>
+</div>
+    <!-- Location Box -->
+  <div class="border border-black rounded-0 p-3 mb-4 mx-auto" style="border-radius: 10px; border-width:20px; max-width: 1000px; min-width: 350px; width: 100%;">
+  <div class="row align-items-center g-2">
+    <div class="col-10">
+      <div style="font-size:2.7rem;"><b>Location :</b> <span class="fw-bold">Arumbakkam</span></div>
+      <div style="font-size:2.2rem;"><b>Landmark :</b> <span class="fw-bold fs-4">jainagar park (koyambedu bus stand opposite)</span></div>
+      <div style="font-size:2.2rem;"><b>Address :</b> <span class="fw-semibold"> Jai nagar Arumbakkam</span></div>
+    </div>
+    <div class="col-2 text-end">
+      <img src="SCC Homes/page11 icons/page11 icons/map.png" alt="Location" style="height: 100px;">
+    </div>
+  </div>
+</div>
+    <!-- Price Per Sqft -->
+    <div class="mb-4 text-center fw-bold" style="font-size:1.5rem;">Just <span class="fw-bold text-danger" style="font-size: 1.5em;">12000</span> per_sqft
+</div>
+    <!-- Project Details List -->
+<div class="row justify-content-center align-items-start">
+  <div class="col-12" style="max-width:1000px; margin:0 auto;">
+    <div class="position-relative">
+      <div>
+        <div class="d-flex align-items-center mb-3" style="gap: 90px;">
+          <img src="SCC Homes/page11 icons/page11 icons/buillding.png" style="width:37px; height:37px;" class="me-2">
+          <span class="fw-bold" style="width:240px; font-size:1.8rem;">Floors</span>
+          <span class="fw-bold" style="width:500px; font-size:1.8rem; display:inline-block;">-Stilt +3 Floors,6 Units</span>
+        </div>
+        <div class="d-flex align-items-center mb-3" style="gap: 90px;">
+          <img src="SCC Homes/page11 icons/page11 icons/bedroom.png" style="width:37px; height:37px;" class="me-2">
+          <span class="fw-bold" style="width:240px; font-size:1.8rem;">2-3 BHK flat</span>
+          <span class="fw-bold" style="width:500px; font-size:1.8rem; display:inline-block;">-885 Sqft to 1047Sqft Only</span>
+        </div>
+        <div class="d-flex align-items-center mb-3" style="gap: 90px;">
+          <img src="SCC Homes/page11 icons/page11 icons/money.png" style="width:32px;" class="me-2">
+          <span class="fw-bold" style="width:240px; font-size:1.8rem;">Basic Price</span>
+          <span class="fw-bold" style="width:500px; font-size:1.8rem; display:inline-block;">-1.06Cr to 1.25Cr Only</span>
+        </div>
+        <div class="d-flex align-items-center mb-3" style="gap: 90px;">
+          <img src="SCC Homes/page11 icons/page11 icons/network.png" style="width:32px;" class="me-2">
+          <span class="fw-bold" style="width:240px; font-size:1.8rem;">UDS</span>
+          <span class="fw-bold" style="width:500px; font-size:1.8rem; display:inline-block;">-365-431</span>
+        </div>
+        <div class="d-flex align-items-center mb-3" style="gap: 90px;">
+          <img src="SCC Homes/page11 icons/page11 icons/percent.png" style="width:32px;" class="me-2">
+          <span class="fw-bold" style="width:240px; font-size:1.8rem;">OtherCost +GST</span>
+          <span class="fw-bold" style="width:500px; font-size:1.8rem; display:inline-block;">-6.5L+5% + Regi Extra</span>
+        </div>
+        <div class="d-flex align-items-center mb-3" style="gap: 90px;">
+          <img src="SCC Homes/page11 icons/page11 icons/analytics.png" style="width:32px;" class="me-2">
+          <span class="fw-bold" style="width:240px; font-size:1.8rem;">Available</span>
+          <span class="fw-bold" style="width:500px; font-size:1.8rem; display:inline-block;">-4units</span>
+        </div>
+        <div class="d-flex align-items-center mb-3" style="gap: 90px;">
+          <img src="SCC Homes/page11 icons/page11 icons/compass.png" style="width:32px;" class="me-2">
+          <span class="fw-bold" style="width:240px; font-size:1.8rem;">Flats Facing</span>
+          <span class="fw-bold" style="width:500px; font-size:1.8rem; display:inline-block;">-North&South Only</span>
+        </div>
+        <div class="d-flex align-items-center mb-3" style="gap: 90px;">
+          <img src="SCC Homes/page11 icons/page11 icons/key.png" style="width:32px;" class="me-2">
+          <span class="fw-bold" style="width:240px; font-size:1.8rem;">Handing over</span>
+          <span class="fw-bold" style="width:500px; font-size:1.8rem; display:inline-block;">- Dec - 25</span>
+        </div>
+        <div class="d-flex align-items-center mb-3" style="gap: 90px;">
+          <img src="SCC Homes/page11 icons/page11 icons/mindmap.png" style="width:32px;" class="me-2">
+          <span class="fw-bold" style="width:240px; font-size:1.8rem;">Features</span>
+          <span class="fw-bold" style="width:500px; font-size:1.8rem; display:inline-block;">-CCP/Lift/CCTV</span>
+        </div>
+      </div>
+      <!-- Absolutely position the bank loan block to the right and vertically center with the list -->
+      <div class="position-absolute" style="right:0;top:110px;min-width:170px;text-align:center;">
+        <img src="SCC Homes/page11 icons/page11 icons/payment.png" style="width:80px;">
+        <div class="text-success fw-bold mt-2" style="font-size:1.3rem;">ALL Bank Loan<br>Approved</div>
+      </div>
+    </div>
+  </div>
+</div>
+    <hr class="my-3">
+    <!-- Contact Information -->
+    <div class="d-flex flex-wrap justify-content-between align-items-center mt-2">
+      <div>
+        <span class="me-3"><i class="bi bi-telephone"></i> <b>+91 90035 37946</b></span>
+        <span class="me-3"><i class="bi bi-globe"></i> <b>scchomes.in</b></span>
+      </div>
+      <button class="btn btn-outline-dark btn-sm rounded-2 px-3" style="font-weight:600;">For More Details</button>
+    </div>
+  </div>
+</div>
+
+      <!--youtube section-->
+      <div class="container position-relative w-100">
+        <!-- Image Section -->
+        <img src="SCC Homes/image (3).png" class="w-100 rounded-5" alt="Project 1" style="height: 400px;">
+      
+        <!-- Play Button -->
+        <div class="position-absolute top-50 start-50 translate-middle">
+          <img src="SCC Homes/social media icon/youtube.webp" alt="Play" width="70" height="70" style="cursor: pointer;">
+        </div>
+      </div>       
+
+      <!--Loan section-->
+      <div class="container mt-5 mb-3">
+        <div class="row align-items-stretch">
+          <!-- Left Section: Image with Hover Effect -->
+          <div class="col-md-5 d-flex">
+            <div class="w-100 d-flex flex-column rounded-4 overflow-hidden position-relative" style="background: #000; height:86%;"> 
+              <!-- Background Image -->
+              <img src="SCC Homes/Group 1171274990 (2).png" 
+                   class="w-100" 
+                   style="height: 100%; object-fit: cover;" 
+                   alt="Loan Eligibility">
+              
+              <!-- Text & Button Overlay -->
+              <div class="position-absolute top-50 start-50 translate-middle text-center text-white px-3" style="z-index: 2;">
+                <h4 class="fw-bold">Looking for Loan?</h4>
+                <button class="btn btn-outline-light mt-3 thick-border rounded-0">
+                  Check Your Loan Eligibility 
+                  <i>
+                    <img src="SCC Homes/Vector (1).png" alt="arrow" width="12" height="15">
+                  </i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Section: EMI Calculator -->
+          <div class="col-md-7">
+            <div class="card shadow-sm p-4 rounded-4 h-90 d-flex flex-column">
+              <h5 class="fw-bold">EMI Calculator</h5>
+              <div class="row">
+      
+                <!-- EMI Calculator Sliders -->
+                <div class="col-md-8">
+                  <div class="mb-4 position-relative">
+                    <label for="depositAmount" class="form-label fw-semibold fs-6">Deposit Amount</label>
+                      <div class="position-absolute top-0 end-0 bg-light border rounded px-2 py-1 fw-semibold fs-6">
+                        ₹ 25,00,000
+                      </div>
+                      <input type="range" class="form-range range-slider" id="depositAmount" min="100000" max="100000000" step="100000">
+                      <div class="d-flex justify-content-between fw-semibold fs-6">
+                          <span>₹ 1 Lac</span>
+                          <span>₹ 10 Cr</span>
+                      </div>
+                  </div>
+                    
+                    <div class="mb-4 position-relative">
+                      <label for="tenure" class="form-label fw-semibold fs-6">Tenure (Years)</label>
+                      <div class="position-absolute top-0 end-0 bg-light border rounded px-2 py-1 fw-semibold fs-6">
+                        30
+                      </div>
+                      <input type="range" class="form-range range-slider" id="tenure" min="1" max="30" step="1">
+                      <div class="d-flex justify-content-between fw-semibold fs-6">
+                        <span>1</span>
+                        <span>30</span>
+                      </div>
+                    </div>
+                    <div class="mb-4 position-relative">
+                      <label for="interestRate" class="form-label fw-semibold fs-6">Interest Rate (% P.A.)</label>
+                      <div class="position-absolute top-0 end-0 bg-light border rounded px-2 py-1 fw-semibold fs-6">
+                        8.7 %
+                      </div>
+                      <input type="range" class="form-range range-slider" id="interestRate" min="0.5" max="15" step="0.1">
+                      <div class="d-flex justify-content-between fw-semibold fs-6">
+                        <span>0.5</span>
+                        <span>15</span>
+                      </div>
+                    </div>
+                  </div>
+                <!-- EMI Details -->
+                <div class="col-md-4">
+                    <div class="card bg-light p-3 rounded-4 h-100" style="box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.40);">
+                      <p class=" fw-semibold text-muted mb-1 fs-6">Monthly Home Loan EMI</p>
+                      <h6 class="fw-bold mb-4 fs-4">₹ 19,578</h6>
+                      <div>
+                        <p class="fw-semibold text-muted mb-1 fs-6">Principal Amount</p>
+                        <h6 class="fw-bold mb-4 fs-4">₹ 25,00,000</h6>
+                      </div>
+                      <div>
+                        <p class="fw-semibold text-muted mb-1 fs-6">Interest Amount</p>
+                        <h6 class="fw-bold mb-4 fs-4">₹ 45,48,188</h6>
+                      </div>
+                      <div>
+                        <p class="fw-semibold text-muted mb-1 fs-6">Total Amount Payable</p>
+                        <h6 class="fw-bold mb-4 fs-4">₹ 70,48,188</h6>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Section -->
+    <section class="faq-section" style="max-width: 1600px; margin: 0 auto; margin-bottom: 80px;">
+      <div class="container">
+          <h2 class="faq-heading text-center">Why should you buy this property ?</h2>
+          <p class="faq-subtext text-center">At eu lobortis pretium tincidunt amet lacus ut aenean aliquet.</p>
+
+          <div class="row justify-content-center">
+              <div class="col-12 col-md-10">
+                  <div class="faq-container">
+                      <!-- FAQ Item 1 (Expanded by default) -->
+                      <div class="faq-item active">
+                          <button class="faq-button d-flex justify-content-between align-items-center w-100">
+                              <span class="faq-number">01</span>
+                              <span class="faq-question flex-grow-1">What makes this property a great investment?</span>
+                              <span class="faq-toggle"></span>
+                          </button>
+                          <div class="faq-answer">
+                              The first step is to get pre-approved for a mortgage to understand your budget and improve your chances when making an offer.
+                          </div>
+                      </div>
+
+                      <!-- FAQ Item 2 -->
+                      <div class="faq-divider"></div>
+                      <div class="faq-item">
+                          <button class="faq-button d-flex justify-content-between align-items-center w-100">
+                              <span class="faq-number">02</span>
+                              <span class="faq-question flex-grow-1">Is the property in a good location?</span>
+                              <span class="faq-toggle"></span>
+                          </button>
+                          <div class="faq-answer">
+                              Additional costs include property taxes, insurance, maintenance, and closing costs.
+                          </div>
+                      </div>
+
+                      <!-- FAQ Item 3 -->
+                      <div class="faq-divider"></div>
+                      <div class="faq-item">
+                          <button class="faq-button d-flex justify-content-between align-items-center w-100">
+                              <span class="faq-number">03</span>
+                              <span class="faq-question flex-grow-1">What are the key features of the property?</span>
+                              <span class="faq-toggle"></span>
+                          </button>
+                          <div class="faq-answer">
+                              A home inspection is a professional evaluation of the property's condition. It is highly recommended to identify potential issues.
+                          </div>
+                      </div>
+
+                      <!-- FAQ Item 4 -->
+                      <div class="faq-divider"></div>
+                      <div class="faq-item">
+                          <button class="faq-button d-flex justify-content-between align-items-center w-100">
+                              <span class="faq-number">04</span>
+                              <span class="faq-question flex-grow-1">Is this property move-in ready?</span>
+                              <span class="faq-toggle"></span>
+                          </button>
+                          <div class="faq-answer">
+                              Your offer should be based on market research, comparable sales, and your budget.
+                          </div>
+                      </div>
+
+                      <!-- FAQ Item 5 -->
+                      <div class="faq-divider"></div>
+                      <div class="faq-item">
+                          <button class="faq-button d-flex justify-content-between align-items-center w-100">
+                              <span class="faq-number">05</span>
+                              <span class="faq-question flex-grow-1">What financing options are available?</span>
+                              <span class="faq-toggle"></span>
+                          </button>
+                          <div class="faq-answer">
+                              Repairs can increase your home's value and appeal, but it depends on the market and buyer expectations.
+                          </div>
+                      </div>
+                      <div class="faq-divider" style="margin-top: 16px;"></div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </section>
+
+  <!-- Trending Projects Section with Swiper -->
+  <!-- Add Swiper CSS in your <head> -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+      <h2 class="display-6 fw-bold">Trending Projects</h2>
+      <div class="text-center mt-4 mt-lg-0">
+        <a href="#" class="btn btn-white border border-black text-black fw-semibold px-4 py-2">View All</a>
+      </div>
+    </div>
+
+    <!-- Swiper Container -->
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+
+        <!-- Slide 1 -->
+        <div class="swiper-slide">
+          <div class="card shadow-sm h-100" style="border-radius: 12px; padding: 16px; background-color: #FFFFFF;">
+            <!-- Image -->
+            <div class="position-relative" style="margin: -16px -16px 0;">
+              <img src="SCC Homes/image (11).png" class="img-fluid" style="width: 100%; height: 200px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px;" alt="Property Image">
+              <span class="badge position-absolute" style="top: 10px; right: 10px; background-color: #4AA8FF; color: #fff; font-size: 10px; padding: 4px 8px; border-radius: 4px;">under construction</span>
+            </div>
+
+            <!-- Location -->
+            <div class="d-flex align-items-center mt-3" style="gap: 8px;">
+              <img src="SCC Homes/Vector.png" alt="Location Icon" style="width: 14px; height: 14px;">
+              <span style="font-size: 14px; font-weight: 600;">Anna Nagar, Chennai</span>
+            </div>
+
+            <!-- Specs -->
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <div class="d-flex align-items-center" style="gap: 6px;">
+                <img src="SCC Homes/selection 1.png" alt="Floorplan" style="width: 14px; height: 14px;">
+                <span style="font-size: 13px; font-weight: 500; color: #444;">350 - 800 Sqft</span>
+              </div>
+              <div class="d-flex align-items-center" style="gap: 6px;">
+                <img src="SCC Homes/XMLID_3876_.png" alt="Bedrooms" style="width: 14px; height: 14px;">
+                <span style="font-size: 13px; font-weight: 500; color: #444;">2,3 BHK</span>
+              </div>
+            </div>
+
+            <!-- Price -->
+            <div class="mt-2 mb-2" style="font-size: 16px; font-weight: 700;">
+              ₹35.57 L - 38.61 L
+            </div>
+            <hr>
+
+            <!-- Amenities -->
+            <div class="mt-3">
+              <div class="row text-center">
+                <div class="col-6 d-flex align-items-center" style="gap: 6px;">
+                  <img src="SCC Homes/car 1.png" alt="Car Parking" style="width: 14px; height: 14px;">
+                  <span style="font-size: 12px; font-weight: 600; color: #666;">Car Parking</span>
+                </div>
+                <div class="col-6 d-flex align-items-center" style="gap: 6px;">
+                  <img src="SCC Homes/Group.png" alt="CCTV" style="width: 14px; height: 14px;">
+                  <span style="font-size: 12px; font-weight: 600; color: #666;">CCTV</span>
+                </div>
+                <div class="col-6 d-flex align-items-center mt-2" style="gap: 6px;">
+                  <img src="SCC Homes/Group (1).png" alt="Swimming Pool" style="width: 14px; height: 14px;">
+                  <span style="font-size: 12px; font-weight: 600; color: #666;">Swimming Pool</span>
+                </div>
+                <div class="col-6 d-flex align-items-center mt-2" style="gap: 6px;">
+                  <img src="SCC Homes/Group (2).png" alt="Lift" style="width: 14px; height: 14px;">
+                  <span style="font-size: 12px; font-weight: 600; color: #666;">Lift</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Button -->
+            <div class="mt-3 text-start">
+              <button class="btn btn-primary w-50" style="border-radius: 6px; font-size: 14px; font-weight: 600; background-color: #4AA8FF; border: none;">
+                View Details
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add more swiper-slide blocks as needed -->
+        <div class="swiper-slide">
+            <div class="card shadow-sm h-100" style="border-radius: 12px; padding: 16px; background-color: #FFFFFF;">
+              <!-- Image -->
+              <div class="position-relative" style="margin: -16px -16px 0;">
+                <img src="SCC Homes/image (11).png" class="img-fluid" style="width: 100%; height: 200px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px;" alt="Property Image">
+                <span class="badge position-absolute" style="top: 10px; right: 10px; background-color: #4AA8FF; color: #fff; font-size: 10px; padding: 4px 8px; border-radius: 4px;">under construction</span>
+              </div>
+  
+              <!-- Location -->
+              <div class="d-flex align-items-center mt-3" style="gap: 8px;">
+                <img src="SCC Homes/Vector.png" alt="Location Icon" style="width: 14px; height: 14px;">
+                <span style="font-size: 14px; font-weight: 600;">Anna Nagar, Chennai</span>
+              </div>
+  
+              <!-- Specs -->
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <div class="d-flex align-items-center" style="gap: 6px;">
+                  <img src="SCC Homes/selection 1.png" alt="Floorplan" style="width: 14px; height: 14px;">
+                  <span style="font-size: 13px; font-weight: 500; color: #444;">350 - 800 Sqft</span>
+                </div>
+                <div class="d-flex align-items-center" style="gap: 6px;">
+                  <img src="SCC Homes/XMLID_3876_.png" alt="Bedrooms" style="width: 14px; height: 14px;">
+                  <span style="font-size: 13px; font-weight: 500; color: #444;">2,3 BHK</span>
+                </div>
+              </div>
+  
+              <!-- Price -->
+              <div class="mt-2 mb-2" style="font-size: 16px; font-weight: 700;">
+                ₹35.57 L - 38.61 L
+              </div>
+              <hr>
+  
+              <!-- Amenities -->
+              <div class="mt-3">
+                <div class="row text-center">
+                  <div class="col-6 d-flex align-items-center" style="gap: 6px;">
+                    <img src="SCC Homes/car 1.png" alt="Car Parking" style="width: 14px; height: 14px;">
+                    <span style="font-size: 12px; font-weight: 600; color: #666;">Car Parking</span>
+                  </div>
+                  <div class="col-6 d-flex align-items-center" style="gap: 6px;">
+                    <img src="SCC Homes/Group.png" alt="CCTV" style="width: 14px; height: 14px;">
+                    <span style="font-size: 12px; font-weight: 600; color: #666;">CCTV</span>
+                  </div>
+                  <div class="col-6 d-flex align-items-center mt-2" style="gap: 6px;">
+                    <img src="SCC Homes/Group (1).png" alt="Swimming Pool" style="width: 14px; height: 14px;">
+                    <span style="font-size: 12px; font-weight: 600; color: #666;">Swimming Pool</span>
+                  </div>
+                  <div class="col-6 d-flex align-items-center mt-2" style="gap: 6px;">
+                    <img src="SCC Homes/Group (2).png" alt="Lift" style="width: 14px; height: 14px;">
+                    <span style="font-size: 12px; font-weight: 600; color: #666;">Lift</span>
+                  </div>
+                </div>
+              </div>
+  
+              <!-- Button -->
+              <div class="mt-3 text-start">
+                <button class="btn btn-primary w-50" style="border-radius: 6px; font-size: 14px; font-weight: 600; background-color: #4AA8FF; border: none;">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="card shadow-sm h-100" style="border-radius: 12px; padding: 16px; background-color: #FFFFFF;">
+              <!-- Image -->
+              <div class="position-relative" style="margin: -16px -16px 0;">
+                <img src="SCC Homes/image (11).png" class="img-fluid" style="width: 100%; height: 200px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px;" alt="Property Image">
+                <span class="badge position-absolute" style="top: 10px; right: 10px; background-color: #4AA8FF; color: #fff; font-size: 10px; padding: 4px 8px; border-radius: 4px;">under construction</span>
+              </div>
+  
+              <!-- Location -->
+              <div class="d-flex align-items-center mt-3" style="gap: 8px;">
+                <img src="SCC Homes/Vector.png" alt="Location Icon" style="width: 14px; height: 14px;">
+                <span style="font-size: 14px; font-weight: 600;">Anna Nagar, Chennai</span>
+              </div>
+  
+              <!-- Specs -->
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <div class="d-flex align-items-center" style="gap: 6px;">
+                  <img src="SCC Homes/selection 1.png" alt="Floorplan" style="width: 14px; height: 14px;">
+                  <span style="font-size: 13px; font-weight: 500; color: #444;">350 - 800 Sqft</span>
+                </div>
+                <div class="d-flex align-items-center" style="gap: 6px;">
+                  <img src="SCC Homes/XMLID_3876_.png" alt="Bedrooms" style="width: 14px; height: 14px;">
+                  <span style="font-size: 13px; font-weight: 500; color: #444;">2,3 BHK</span>
+                </div>
+              </div>
+  
+              <!-- Price -->
+              <div class="mt-2 mb-2" style="font-size: 16px; font-weight: 700;">
+                ₹35.57 L - 38.61 L
+              </div>
+              <hr>
+  
+              <!-- Amenities -->
+              <div class="mt-3">
+                <div class="row text-center">
+                  <div class="col-6 d-flex align-items-center" style="gap: 6px;">
+                    <img src="SCC Homes/car 1.png" alt="Car Parking" style="width: 14px; height: 14px;">
+                    <span style="font-size: 12px; font-weight: 600; color: #666;">Car Parking</span>
+                  </div>
+                  <div class="col-6 d-flex align-items-center" style="gap: 6px;">
+                    <img src="SCC Homes/Group.png" alt="CCTV" style="width: 14px; height: 14px;">
+                    <span style="font-size: 12px; font-weight: 600; color: #666;">CCTV</span>
+                  </div>
+                  <div class="col-6 d-flex align-items-center mt-2" style="gap: 6px;">
+                    <img src="SCC Homes/Group (1).png" alt="Swimming Pool" style="width: 14px; height: 14px;">
+                    <span style="font-size: 12px; font-weight: 600; color: #666;">Swimming Pool</span>
+                  </div>
+                  <div class="col-6 d-flex align-items-center mt-2" style="gap: 6px;">
+                    <img src="SCC Homes/Group (2).png" alt="Lift" style="width: 14px; height: 14px;">
+                    <span style="font-size: 12px; font-weight: 600; color: #666;">Lift</span>
+                  </div>
+                </div>
+              </div>
+  
+              <!-- Button -->
+              <div class="mt-3 text-start">
+                <button class="btn btn-primary w-50" style="border-radius: 6px; font-size: 14px; font-weight: 600; background-color: #4AA8FF; border: none;">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="card shadow-sm h-100" style="border-radius: 12px; padding: 16px; background-color: #FFFFFF;">
+              <!-- Image -->
+              <div class="position-relative" style="margin: -16px -16px 0;">
+                <img src="SCC Homes/image (11).png" class="img-fluid" style="width: 100%; height: 200px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px;" alt="Property Image">
+                <span class="badge position-absolute" style="top: 10px; right: 10px; background-color: #4AA8FF; color: #fff; font-size: 10px; padding: 4px 8px; border-radius: 4px;">under construction</span>
+              </div>
+  
+              <!-- Location -->
+              <div class="d-flex align-items-center mt-3" style="gap: 8px;">
+                <img src="SCC Homes/Vector.png" alt="Location Icon" style="width: 14px; height: 14px;">
+                <span style="font-size: 14px; font-weight: 600;">Anna Nagar, Chennai</span>
+              </div>
+  
+              <!-- Specs -->
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <div class="d-flex align-items-center" style="gap: 6px;">
+                  <img src="SCC Homes/selection 1.png" alt="Floorplan" style="width: 14px; height: 14px;">
+                  <span style="font-size: 13px; font-weight: 500; color: #444;">350 - 800 Sqft</span>
+                </div>
+                <div class="d-flex align-items-center" style="gap: 6px;">
+                  <img src="SCC Homes/XMLID_3876_.png" alt="Bedrooms" style="width: 14px; height: 14px;">
+                  <span style="font-size: 13px; font-weight: 500; color: #444;">2,3 BHK</span>
+                </div>
+              </div>
+  
+              <!-- Price -->
+              <div class="mt-2 mb-2" style="font-size: 16px; font-weight: 700;">
+                ₹35.57 L - 38.61 L
+              </div>
+              <hr>
+  
+              <!-- Amenities -->
+              <div class="mt-3">
+                <div class="row text-center">
+                  <div class="col-6 d-flex align-items-center" style="gap: 6px;">
+                    <img src="SCC Homes/car 1.png" alt="Car Parking" style="width: 14px; height: 14px;">
+                    <span style="font-size: 12px; font-weight: 600; color: #666;">Car Parking</span>
+                  </div>
+                  <div class="col-6 d-flex align-items-center" style="gap: 6px;">
+                    <img src="SCC Homes/Group.png" alt="CCTV" style="width: 14px; height: 14px;">
+                    <span style="font-size: 12px; font-weight: 600; color: #666;">CCTV</span>
+                  </div>
+                  <div class="col-6 d-flex align-items-center mt-2" style="gap: 6px;">
+                    <img src="SCC Homes/Group (1).png" alt="Swimming Pool" style="width: 14px; height: 14px;">
+                    <span style="font-size: 12px; font-weight: 600; color: #666;">Swimming Pool</span>
+                  </div>
+                  <div class="col-6 d-flex align-items-center mt-2" style="gap: 6px;">
+                    <img src="SCC Homes/Group (2).png" alt="Lift" style="width: 14px; height: 14px;">
+                    <span style="font-size: 12px; font-weight: 600; color: #666;">Lift</span>
+                  </div>
+                </div>
+              </div>
+  
+              <!-- Button -->
+              <div class="mt-3 text-start">
+                <button class="btn btn-primary w-50" style="border-radius: 6px; font-size: 14px; font-weight: 600; background-color: #4AA8FF; border: none;">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="card shadow-sm h-100" style="border-radius: 12px; padding: 16px; background-color: #FFFFFF;">
+              <!-- Image -->
+              <div class="position-relative" style="margin: -16px -16px 0;">
+                <img src="SCC Homes/image (11).png" class="img-fluid" style="width: 100%; height: 200px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px;" alt="Property Image">
+                <span class="badge position-absolute" style="top: 10px; right: 10px; background-color: #4AA8FF; color: #fff; font-size: 10px; padding: 4px 8px; border-radius: 4px;">under construction</span>
+              </div>
+  
+              <!-- Location -->
+              <div class="d-flex align-items-center mt-3" style="gap: 8px;">
+                <img src="SCC Homes/Vector.png" alt="Location Icon" style="width: 14px; height: 14px;">
+                <span style="font-size: 14px; font-weight: 600;">Anna Nagar, Chennai</span>
+              </div>
+  
+              <!-- Specs -->
+              <div class="d-flex justify-content-between align-items-center mt-2">
+                <div class="d-flex align-items-center" style="gap: 6px;">
+                  <img src="SCC Homes/selection 1.png" alt="Floorplan" style="width: 14px; height: 14px;">
+                  <span style="font-size: 13px; font-weight: 500; color: #444;">350 - 800 Sqft</span>
+                </div>
+                <div class="d-flex align-items-center" style="gap: 6px;">
+                  <img src="SCC Homes/XMLID_3876_.png" alt="Bedrooms" style="width: 14px; height: 14px;">
+                  <span style="font-size: 13px; font-weight: 500; color: #444;">2,3 BHK</span>
+                </div>
+              </div>
+  
+              <!-- Price -->
+              <div class="mt-2 mb-2" style="font-size: 16px; font-weight: 700;">
+                ₹35.57 L - 38.61 L
+              </div>
+              <hr>
+  
+              <!-- Amenities -->
+              <div class="mt-3">
+                <div class="row text-center">
+                  <div class="col-6 d-flex align-items-center" style="gap: 6px;">
+                    <img src="SCC Homes/car 1.png" alt="Car Parking" style="width: 14px; height: 14px;">
+                    <span style="font-size: 12px; font-weight: 600; color: #666;">Car Parking</span>
+                  </div>
+                  <div class="col-6 d-flex align-items-center" style="gap: 6px;">
+                    <img src="SCC Homes/Group.png" alt="CCTV" style="width: 14px; height: 14px;">
+                    <span style="font-size: 12px; font-weight: 600; color: #666;">CCTV</span>
+                  </div>
+                  <div class="col-6 d-flex align-items-center mt-2" style="gap: 6px;">
+                    <img src="SCC Homes/Group (1).png" alt="Swimming Pool" style="width: 14px; height: 14px;">
+                    <span style="font-size: 12px; font-weight: 600; color: #666;">Swimming Pool</span>
+                  </div>
+                  <div class="col-6 d-flex align-items-center mt-2" style="gap: 6px;">
+                    <img src="SCC Homes/Group (2).png" alt="Lift" style="width: 14px; height: 14px;">
+                    <span style="font-size: 12px; font-weight: 600; color: #666;">Lift</span>
+                  </div>
+                </div>
+              </div>
+  
+              <!-- Button -->
+              <div class="mt-3 text-start">
+                <button class="btn btn-primary w-50" style="border-radius: 6px; font-size: 14px; font-weight: 600; background-color: #4AA8FF; border: none;">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+      </div>
+
+      <!-- Swiper Navigation -->
+      <div class="swiper-button-next text-secondary "></div>
+      <div class="swiper-button-prev text-secondary"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Swiper JS before </body> -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+<!-- Swiper Init Script -->
+<script>
+  var swiper = new Swiper(".mySwiper", {
+    slidesPerView: 1,
+    spaceBetween: 20,
+    loop: false,
+    autoplay: {
+      delay: 2000,
+      disableOnInteraction: false
+    },
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+      hideOnClick: true // Hide navigation arrows when clicked
+    },
+    breakpoints: {
+      576: {
+        slidesPerView: 2
+      },
+      768: {
+        slidesPerView: 3
+      },
+      992: {
+        slidesPerView: 4
+      }
+    }
+  });
+
+  // Add this after Swiper initialization
+  const swiperButtons = document.querySelectorAll('.swiper-button-next, .swiper-button-prev');
+  swiperButtons.forEach(button => {
+    button.style.transform = 'scale(0.5)'; // Reduce size to 70%
+    button.style.width = '10px';  // Set smaller width
+    button.style.height = '10px'; // Set smaller height
+  });
+</script>
+
+  
+  
+  <!-- jQuery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+
+  <!-- Bootstrap JS -->
+  <script src="https://maxcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script>
+
+  <!-- Slick Carousel JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.min.js"></script>
+  <!-- CTA Banner -->
+  <div class="cta-banner-wrapper">
+      <div class="cta-banner-container">
+          <div class="row align-items-center bg-light-blue mt-5 rounded-0 p-5">
+              <div class="col-lg-6 mb-4 mb-lg-0">
+                  <h2 class="mb-4">
+                      <span class="fw-bold">Find your</span>
+                      <span class="fw-bold text-primary">dream home</span>
+                      <span class="fw-bold">today!</span>
+                  </h2>
+                  <p class="text-muted mb-4">Discover the perfect property tailored to your needs and preferences with our expert guidance.</p>
+                  <div class="d-flex gap-3">
+                      <a href="#" class="btn btn-outline-primary text-dark rounded-0 align-items-center gap-2">
+                          Contact Us
+                          <i><img src="SCC Homes/Group (3).png" alt="arrow" style="width: 12px; height: 15px;"></i>
+                      </a>
+                      <a href="#" class="btn btn-outline-primary text-dark rounded-0 d-flex align-items-center gap-2">
+                          Check Your Loan Eligibility
+                          <i><img src="SCC Homes/Group (3).png" alt="arrow" style="width: 15px; height: 20px; padding: 2px;"></i>
+                      </a>
+                  </div>
+              </div>
+              <div class="col-lg-6">
+                  <img src="SCC Homes/Group 1171274990.png" alt="City Illustration" class="img-fluid">
+              </div>
+          </div>
+      </div>
+  </div>
+
+
+  <!-- Footer -->
+  <footer class="bg-black text-white mt-3">
+      <div class="container">
+          <div class="row">
+              <!-- Logo and Description -->
+              <div class="col-lg-3 mb-4">
+                  <div class="d-flex align-items-center mb-3">
+                      <img src="SCC Homes/image 712 (1) 1 (1).png" alt="SCC HOMES" class="me-2" height="50">
+                      <h4 class="mb-0 fw-bold"></h4>
+                  </div>
+                  <p class="text-white small fs-6">
+                      Aenean leo ligula, porttitor eu, consequat vitae, eleifend ac, enim. Aliquam lorem ante.
+                  </p>
+              </div>
+
+              <!-- Links -->
+              <div class="col-lg-3 mb-4">
+                  <h5 class="text-white mb-3">Links</h5>
+                  <ul class="list-unstyled">
+                      <li class="mb-2"><a href="#" class="text-primary text-decoration-none">About us</a></li>
+                      <li class="mb-2"><a href="#" class="text-white text-decoration-none">Properties</a></li>
+                      <li class="mb-2"><a href="#" class="text-white text-decoration-none">Property Details</a></li>
+                      <li><a href="#" class="text-white text-decoration-none">Blog</a></li>
+                  </ul>
+              </div>
+
+              <!-- Information -->
+              <div class="col-lg-3 mb-4">
+                  <h5 class="text-white mb-3">Information</h5>
+                  <ul class="list-unstyled">
+                      <li class="mb-2"><a href="#" class="text-white text-decoration-none">Contact us</a></li>
+                      <li class="mb-2"><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+                      <li class="mb-2"><a href="#" class="text-white text-decoration-none">FAQ</a></li>
+                      <li><a href="#" class="text-white text-decoration-none">404</a></li>
+                  </ul>
+              </div>
+
+              <!-- Contact -->
+              <div class="col-lg-3 mb-4">
+                  <h5 class="text-white mb-3">Contact</h5>
+                  <ul class="list-unstyled mb-4">
+                      <li class="mb-2">
+                          <a href="tel:+919876543210" class="text-white text-decoration-none">+91 9876543210</a>
+                      </li>
+                      <li>
+                          <a href="mailto:example@gmail.com" class="text-white text-decoration-none">example@gmail.com</a>
+                      </li>
+                  </ul>
+                  <div class="d-flex gap-2">
+                      <a href="#" class="btn btn-dark btn-sm border">
+                          <i class="bi bi-facebook text-white"></i>
+                      </a>
+                      <a href="#" class="btn btn-dark btn-sm border">
+                          <i class="bi bi-twitter-x text-white"></i>
+                      </a>
+                      <a href="#" class="btn btn-dark btn-sm border">
+                          <i class="bi bi-linkedin text-white"></i>
+                      </a>
+                      <a href="#" class="btn btn-dark btn-sm border">
+                          <i class="bi bi-vimeo text-white"></i>
+                      </a>
+                  </div>
+              </div>
+          </div>
+          <div class="border-top border-white mt-4 pt-3 pb-3">
+              <p class="text-center text-white mb-0 ">2024 ©SCC homes. All rights reserved.</p>
+          </div>
+      </div>
+  </footer>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Add JavaScript for FAQ interaction
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqButtons = document.querySelectorAll('.faq-button');
+
+            faqButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const faqItem = this.parentElement;
+                    const isActive = faqItem.classList.contains('active');
+
+                    // Close all FAQ items
+                    document.querySelectorAll('.faq-item').forEach(item => item.classList.remove('active'));
+
+                    // Toggle the clicked FAQ item
+                    if (!isActive) {
+                        faqItem.classList.add('active');
+                    }
+                });
+            });
+        });
+  window.onload = function () {
+    setTimeout(function () {
+      const adModal = new bootstrap.Modal(document.getElementById('adModal'));
+      adModal.show();
+    }, 10000);  
+  };
+    </script>
+</body>
+
+</html>

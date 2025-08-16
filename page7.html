@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apartment Listing</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+    </style>
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand d-flex align-items-end" href="#">
+                <img src="SCC Homes/image 713.png" alt="SCC Homes Logo" height="40" width="90">
+            </a>
+
+            <!-- Mobile Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fs-5" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fs-5" href="#">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fs-5" href="#">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fs-5" href="#">Trending Project</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fs-5" href="#">Construction</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link text-dark fs-5 d-flex align-items-center gap-1" href="#"
+                            id="locationDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="SCC Homes/map-pin.png" alt="location" height="20" width="20"> Chennai <i
+                                class="bi bi-chevron-down ms-2"></i>
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="locationDropdown">
+                            <li><a class="dropdown-item" href="#">Coimbatore</a></li>
+                            <li><a class="dropdown-item" href="#">Madurai</a></li>
+                            <li><a class="dropdown-item" href="#">Trichy</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="btn text-white px-3 py-2" style="background-color: #4AA8FF;">Join Venture</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Title Banner -->
+    <section class="page-title-banner"
+        style="background-image: url('./SCC Homes/Group 1171274990 (1).png');height: 300px; display: flex; align-items: flex-end; padding-bottom: 120px;">
+        <h1 class="text-white display-4 fw-bold ">Agricultural Lands</h1>
+    </section>
+
+    <section class="search-filter-bar">
+        <div class="container">
+            <div class="filter-card d-flex flex-wrap rounded-4 align-items-center justify-content-between">
+                <div class="d-flex flex-wrap align-items-center flex-grow-1 gap-3">
+                    <div class="filter-btn-container">
+                        <button class="filter-btn btn btn-outline-secondary flex-grow-1" type="button" id="areaDropdown"
+                            data-bs-toggle="dropdown">
+                            Area
+                        </button>
+                    </div>
+    
+                    <div class="filter-btn-container">
+                        <button class="filter-btn btn btn-outline-secondary flex-grow-1" type="button" id="typeDropdown"
+                            data-bs-toggle="dropdown">
+                            All Types
+                        </button>
+                    </div>
+                    <div class="filter-btn-container">
+                        <button class="filter-btn btn btn-outline-secondary flex-grow-1" type="button" id="bhkDropdown"
+                            data-bs-toggle="dropdown">
+                            BHK
+                        </button>
+                    </div>
+                    <div class="filter-btn-container">
+                        <button class="filter-btn btn btn-outline-secondary flex-grow-1" type="button" id="statusDropdown"
+                            data-bs-toggle="dropdown">
+                            All Status
+                        </button>
+    
+                    </div>
+                    <div class="filter-btn-container">
+                        <button class="filter-btn btn btn-outline-secondary flex-grow-1" type="button" id="minPriceDropdown"
+                            data-bs-toggle="dropdown">
+                            Min Price
+                        </button>
+                    </div>
+    
+                    <div class="filter-btn-container">
+                        <button class="filter-btn btn btn-outline-secondary flex-grow-1" type="button" id="maxPriceDropdown"
+                            data-bs-toggle="dropdown">
+                            Max Price
+                        </button>
+    
+                        <div class="ms-auto">
+                            <button class="search-btn btn btn-primary mt-3 mt-lg-0">
+                                Search
+                            </button>
+                        </div>
+                    </div>
+                </div>
+    
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Layout -->
+    <div class="container mt-4">
+        <div class="row">
+            <!-- Sidebar Filters -->
+            <aside class="col-lg-3 mb-4">
+                <div class="filter-sidebar">
+                    <!-- Location Filters -->
+                    <div class="filter-section">
+                        <h3 class="filter-heading">City</h3>
+                        <div class="filter-dropdown">
+                            <i class="bi bi-geo-alt filter-dropdown-icon"></i>
+                            <select class="filter-dropdown-input">
+                                <option value="">Choose city</option>
+                                <option>Chennai</option>
+                                <option>Bangalore</option>
+                                <option>Mumbai</option>
+                            </select>
+                        </div>
+                        <h3 class="filter-heading">Area</h3>
+                        <div class="filter-dropdown">
+                            <i class="bi bi-geo-alt filter-dropdown-icon"></i>
+                            <select class="filter-dropdown-input">
+                                <option value="">Choose area</option>
+                                <option>Anna Nagar</option>
+                                <option>T Nagar</option>
+                                <option>Velachery</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Property Status -->
+                    <div class="filter-section">
+                        <h3 class="filter-heading">Plot Sale Type</h3>
+                        <div class="filter-checkbox">
+                            <input type="checkbox" id="ready-occupy">
+                            <label for="ready-occupy">Irrigated land </label>
+                        </div>
+                        <div class="filter-checkbox">
+                            <input type="checkbox" id="under-construction">
+                            <label for="under-construction">Wetland</label>
+                        </div>
+                    </div>
+
+                    <!-- BHK Options -->
+                    <div class="filter-section">
+                        <h3 class="filter-heading">Plot Sale Type</h3>
+                        <div class="filter-checkbox">
+                            <input type="checkbox" id="1bhk">
+                            <label for="1bhk">Acre</label>
+                        </div>
+                        <div class="filter-checkbox">
+                            <input type="checkbox" id="2bhk">
+                            <label for="2bhk">Cent</label>
+                        </div>
+                        <div class="filter-checkbox">
+                            <input type="checkbox" id="3bhk">
+                            <label for="3bhk">Square Meter</label>
+                        </div>
+                        <div class="filter-checkbox">
+                            <input type="checkbox" id="4bhk">
+                            <label for="4bhk">Square Feet</label>
+                        </div>
+                    </div>
+
+                    <!-- Price Range -->
+                    <div class="filter-section">
+                        <h3 class="filter-heading">Price</h3>
+                        <div class="filter-range">
+                            <div class="filter-range-slider">
+                                <div class="filter-range-progress"></div>
+                                <div class="filter-range-handle" style="left: 60%"></div>
+                            </div>
+                            <div class="filter-range-labels">
+                                <span>25 L</span>
+                                <span>90 L</span>
+                            </div>
+                        </div>
+                        <div class="filter-section">
+                            <div class="filter-checkbox">
+                                <input type="checkbox" id="dctp">
+                                <label for="dctp">DCTP Approval</label>
+                            </div>
+                            <div class="filter-checkbox">
+                                <input type="checkbox" id="cmb">
+                                <label for="cmb">CMB Approval</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property Types -->
+                    <div class="filter-section">
+                        <h3 class="filter-heading">Property Types</h3>
+                        <div class="property-type-item">
+                            <span>Apartment</span>
+                            <span class="property-count">10</span>
+                        </div>
+                        <div class="property-type-item">
+                            <span>Villa</span>
+                            <span class="property-count">10</span>
+                        </div>
+                        <div class="property-type-item">
+                            <span>Trending project</span>
+                            <span class="property-count">10</span>
+                        </div>
+                        <div class="property-type-item">
+                            <span>Resale Property</span>
+                            <span class="property-count">10</span>
+                        </div>
+                        <div class="property-type-item">
+                            <span>Individual Villa</span>
+                            <span class="property-count">10</span>
+                        </div>
+                        <div class="property-type-item">
+                            <span>Plots</span>
+                            <span class="property-count">10</span>
+                        </div>
+                        <div class="property-type-item">
+                            <span>Budget Homes</span>
+                            <span class="property-count">10</span>
+                        </div>
+                        <div class="property-type-item">
+                            <span>Duplex Individual</span>
+                            <span class="property-count">10</span>
+                        </div>
+                        <div class="property-type-item">
+                            <span>Prime City</span>
+                            <span class="property-count">10</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <div class="col-lg-9">
+                <!-- Map Section -->
+                <div class="map-placeholder bg-light rounded mb-4 d-flex align-items-center justify-content-center">
+                    <p class="text-muted text-center mb-0">Map Placeholder</p>
+                </div>
+
+                <!-- Property Cards Grid -->
+                <div class="row row-cols-1 row-cols-sm-1 row-cols-md-2 row-cols-lg-3 g-3">
+                    <!-- Property Card 1 -->
+                    <div class="col">
+                        <div class="card shadow-sm"
+                            style="width: auto; border-radius: 12px; padding: 16px; background-color: #FFFFFF;">
+                            <!-- Top Section: Property Image -->
+                            <div class="position-relative"
+                                style="margin-left: -16px; margin-right: -16px; margin-top: -16px;">
+                                <img src="SCC Homes/Agriculture Lands/image.png" alt="Property Image" class="img-fluid"
+                                    style="width: 100%; height: 200px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+                                <span class="badge position-absolute"
+                                    style="top: 10px; right: 10px; background-color: #4AA8FF; color: #FFFFFF; font-size: 10px; padding: 4px 8px; border-radius: 4px;">Irrigated Land</span>
+                            </div>
+
+                            <!-- Location Row -->
+                            <div class="d-flex align-items-center mt-3" style="gap: 8px;">
+                                <img src="SCC Homes/Vector.png" alt="Location Icon" style="width: 14px; height: 14px;">
+                                <span style="font-size: 14px; font-weight: 600; color: #000000;">Anna Nagar,
+                                    Chennai</span>
+                            </div>
+
+                            <!-- Property Specs Row -->
+                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                <div class="d-flex align-items-center" style="gap: 6px;">
+                                    <img src="SCC Homes/selection 1.png" alt="Floorplan Icon"
+                                        style="width: 14px; height: 14px;">
+                                    <span style="font-size: 13px; font-weight: 500; color: #444444;">350 - 800
+                                        Sqft</span>
+                                </div>
+                            </div>
+
+                            <!-- Price Information -->
+                            <div class="mt-2 mb-2"
+                                style="font-size: 16px; font-weight: 700; color: #000000; text-align: start;">
+                                ₹35.57 L - 38.61 L <span style="font-size: 12px; font-weight: 400; color: #888888;">(Per Acre)</span>
+                            </div>
+                            <hr>
+
+                            <!-- CTA Button -->
+                            <div class="mt-3 text-start">
+                                <button class="btn btn-primary w-50"
+                                    style="border-radius: 6px; font-size: 14px; font-weight: 600; background-color: #4AA8FF; border: none;">View
+                                    Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property Card 2 -->
+                    <div class="col">
+                        <div class="card shadow-sm"
+                            style="width: auto; border-radius: 12px; padding: 16px; background-color: #FFFFFF;">
+                            <!-- Top Section: Property Image -->
+                            <div class="position-relative"
+                                style="margin-left: -16px; margin-right: -16px; margin-top: -16px;">
+                                <img src="SCC Homes/Agriculture Lands/image-3.png" alt="Property Image" class="img-fluid"
+                                    style="width: 100%; height: 200px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+                                <span class="badge position-absolute"
+                                    style="top: 10px; right: 10px; background-color: #4AA8FF; color: #FFFFFF; font-size: 10px; padding: 4px 8px; border-radius: 4px;">Wetland</span>
+                            </div>
+
+                            <!-- Location Row -->
+                            <div class="d-flex align-items-center mt-3" style="gap: 8px;">
+                                <img src="SCC Homes/Vector.png" alt="Location Icon" style="width: 14px; height: 14px;">
+                                <span style="font-size: 14px; font-weight: 600; color: #000000;">Anna Nagar,
+                                    Chennai</span>
+                            </div>
+
+                            <!-- Property Specs Row -->
+                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                <div class="d-flex align-items-center" style="gap: 6px;">
+                                    <img src="SCC Homes/selection 1.png" alt="Floorplan Icon"
+                                        style="width: 14px; height: 14px;">
+                                    <span style="font-size: 13px; font-weight: 500; color: #444444;">350 - 800
+                                        Sqft</span>
+                                </div>
+                            </div>
+
+                            <!-- Price Information -->
+                            <div class="mt-2 mb-2"
+                                style="font-size: 16px; font-weight: 700; color: #000000; text-align: start;">
+                                ₹35.57 L - 38.61 L <span style="font-size: 12px; font-weight: 400; color: #888888;">(Per Acre)</span>
+                            </div>
+                            <hr>
+
+                            <!-- CTA Button -->
+                            <div class="mt-3 text-start">
+                                <button class="btn btn-primary w-50"
+                                    style="border-radius: 6px; font-size: 14px; font-weight: 600; background-color: #4AA8FF; border: none;">View
+                                    Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property Card 3 -->
+                    <div class="col">
+                        <div class="card shadow-sm"
+                            style="width: auto; border-radius: 12px; padding: 16px; background-color: #FFFFFF;">
+                            <!-- Top Section: Property Image -->
+                            <div class="position-relative"
+                                style="margin-left: -16px; margin-right: -16px; margin-top: -16px;">
+                                <img src="SCC Homes/Agriculture Lands/image-6.png" alt="Property Image" class="img-fluid"
+                                    style="width: 100%; height: 200px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+                                <span class="badge position-absolute"
+                                    style="top: 10px; right: 10px; background-color: #4AA8FF; color: #FFFFFF; font-size: 10px; padding: 4px 8px; border-radius: 4px;">Irrigated land</span>
+                            </div>
+
+                            <!-- Location Row -->
+                            <div class="d-flex align-items-center mt-3" style="gap: 8px;">
+                                <img src="SCC Homes/Vector.png" alt="Location Icon" style="width: 14px; height: 14px;">
+                                <span style="font-size: 14px; font-weight: 600; color: #000000;">Anna Nagar,
+                                    Chennai</span>
+                            </div>
+
+                            <!-- Property Specs Row -->
+                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                <div class="d-flex align-items-center" style="gap: 6px;">
+                                    <img src="SCC Homes/selection 1.png" alt="Floorplan Icon"
+                                        style="width: 14px; height: 14px;">
+                                    <span style="font-size: 13px; font-weight: 500; color: #444444;">350 - 800
+                                        Sqft</span>
+                                </div>
+                            </div>
+
+                            <!-- Price Information -->
+                            <div class="mt-2 mb-2"
+                                style="font-size: 16px; font-weight: 700; color: #000000; text-align: start;">
+                                ₹35.57 L - 38.61 L <span style="font-size: 12px; font-weight: 400; color: #888888;">(Per Acre)</span>
+                            </div>
+                            <hr>
+
+                            <!-- CTA Button -->
+                            <div class="mt-3 text-start">
+                                <button class="btn btn-primary w-50"
+                                    style="border-radius: 6px; font-size: 14px; font-weight: 600; background-color: #4AA8FF; border: none;">View
+                                    Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property Card 4 -->
+                    <div class="col">
+                        <div class="card shadow-sm"
+                            style="width: auto; border-radius: 12px; padding: 16px; background-color: #FFFFFF;">
+                            <!-- Top Section: Property Image -->
+                            <div class="position-relative"
+                                style="margin-left: -16px; margin-right: -16px; margin-top: -16px;">
+                                <img src="SCC Homes/Agriculture Lands/image-1.png" alt="Property Image" class="img-fluid"
+                                    style="width: 100%; height: 200px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+                                <span class="badge position-absolute"
+                                    style="top: 10px; right: 10px; background-color: #4AA8FF; color: #FFFFFF; font-size: 10px; padding: 4px 8px; border-radius: 4px;">Irrigated land</span>
+                            </div>
+
+                            <!-- Location Row -->
+                            <div class="d-flex align-items-center mt-3" style="gap: 8px;">
+                                <img src="SCC Homes/Vector.png" alt="Location Icon" style="width: 14px; height: 14px;">
+                                <span style="font-size: 14px; font-weight: 600; color: #000000;">Anna Nagar,
+                                    Chennai</span>
+                            </div>
+
+                            <!-- Property Specs Row -->
+                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                <div class="d-flex align-items-center" style="gap: 6px;">
+                                    <img src="SCC Homes/selection 1.png" alt="Floorplan Icon"
+                                        style="width: 14px; height: 14px;">
+                                    <span style="font-size: 13px; font-weight: 500; color: #444444;">350 - 800
+                                        Sqft</span>
+                                </div>
+                            </div>
+
+                            <!-- Price Information -->
+                            <div class="mt-2 mb-2"
+                                style="font-size: 16px; font-weight: 700; color: #000000; text-align: start;">
+                                ₹35.57 L - 38.61 L <span style="font-size: 12px; font-weight: 400; color: #888888;">(Per Acre)</span>
+                            </div>
+                            <hr>
+
+                            <!-- CTA Button -->
+                            <div class="mt-3 text-start">
+                                <button class="btn btn-primary w-50"
+                                    style="border-radius: 6px; font-size: 14px; font-weight: 600; background-color: #4AA8FF; border: none;">View
+                                    Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property Card 5 -->
+                    <div class="col">
+                        <div class="card shadow-sm"
+                            style="width: auto; border-radius: 12px; padding: 16px; background-color: #FFFFFF;">
+                            <!-- Top Section: Property Image -->
+                            <div class="position-relative"
+                                style="margin-left: -16px; margin-right: -16px; margin-top: -16px;">
+                                <img src="SCC Homes/Agriculture Lands/image-4.png" alt="Property Image" class="img-fluid"
+                                    style="width: 100%; height: 200px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+                                <span class="badge position-absolute"
+                                    style="top: 10px; right: 10px; background-color: #4AA8FF; color: #FFFFFF; font-size: 10px; padding: 4px 8px; border-radius: 4px;">Wet
+                                    Land</span>
+                            </div>
+
+                            <!-- Location Row -->
+                            <div class="d-flex align-items-center mt-3" style="gap: 8px;">
+                                <img src="SCC Homes/Vector.png" alt="Location Icon" style="width: 14px; height: 14px;">
+                                <span style="font-size: 14px; font-weight: 600; color: #000000;">Anna Nagar,
+                                    Chennai</span>
+                            </div>
+
+                            <!-- Property Specs Row -->
+                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                <div class="d-flex align-items-center" style="gap: 6px;">
+                                    <img src="SCC Homes/selection 1.png" alt="Floorplan Icon"
+                                        style="width: 14px; height: 14px;">
+                                    <span style="font-size: 13px; font-weight: 500; color: #444444;">350 - 800
+                                        Sqft</span>
+                                </div>
+                                
+                            </div>
+
+                            <!-- Price Information -->
+                            <div class="mt-2 mb-2"
+                                style="font-size: 16px; font-weight: 700; color: #000000; text-align: start;">
+                                ₹35.57 L - 38.61 L <span style="font-size: 12px; font-weight: 400; color: #888888;">(Per Acre)</span>
+                            </div>
+                            <hr>
+                            
+
+                            <!-- CTA Button -->
+                            <div class="mt-3 text-start">
+                                <button class="btn btn-primary w-50"
+                                    style="border-radius: 6px; font-size: 14px; font-weight: 600; background-color: #4AA8FF; border: none;">View
+                                    Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property Card 6 -->
+                    <div class="col">
+                        <div class="card shadow-sm"
+                            style="width: auto; border-radius: 12px; padding: 16px; background-color: #FFFFFF;">
+                            <!-- Top Section: Property Image -->
+                            <div class="position-relative"
+                                style="margin-left: -16px; margin-right: -16px; margin-top: -16px;">
+                                <img src="SCC Homes/Agriculture Lands/image-6.png" alt="Property Image" class="img-fluid"
+                                    style="width: 100%; height: 200px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+                                <span class="badge position-absolute"
+                                    style="top: 10px; right: 10px; background-color: #4AA8FF; color: #FFFFFF; font-size: 10px; padding: 4px 8px; border-radius: 4px;">Irrigated land</span>
+                            </div>
+
+                            <!-- Location Row -->
+                            <div class="d-flex align-items-center mt-3" style="gap: 8px;">
+                                <img src="SCC Homes/Vector.png" alt="Location Icon" style="width: 14px; height: 14px;">
+                                <span style="font-size: 14px; font-weight: 600; color: #000000;">Anna Nagar,
+                                    Chennai</span>
+                            </div>
+
+                            <!-- Property Specs Row -->
+                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                <div class="d-flex align-items-center" style="gap: 6px;">
+                                    <img src="SCC Homes/selection 1.png" alt="Floorplan Icon"
+                                        style="width: 14px; height: 14px;">
+                                    <span style="font-size: 13px; font-weight: 500; color: #444444;">350 - 800
+                                        Sqft</span>
+                                </div>
+                                
+                            </div>
+
+                            <!-- Price Information -->
+                            <div class="mt-2 mb-2"
+                                style="font-size: 16px; font-weight: 700; color: #000000; text-align: start;">
+                                ₹35.57 L - 38.61 L <span style="font-size: 12px; font-weight: 400; color: #888888;">(Per Acre)</span>
+                            </div>
+                            <hr>
+                            
+
+                            <!-- CTA Button -->
+                            <div class="mt-3 text-start">
+                                <button class="btn btn-primary w-50"
+                                    style="border-radius: 6px; font-size: 14px; font-weight: 600; background-color: #4AA8FF; border: none;">View
+                                    Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Promotional Banner -->
+                <div class="container-fluid my-5">
+                    <img src="SCC Homes/image (16).png" alt="Promotional Banner" class="img-fluid w-100 rounded-4">
+                </div>
+
+                <!-- Additional Property Cards -->
+                <div class="row g-3 mb-5">
+                    <!-- Property Card 7 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card shadow-sm"
+                            style="width: auto; border-radius: 12px; padding: 16px; background-color: #FFFFFF;">
+                            <!-- Top Section: Property Image -->
+                            <div class="position-relative"
+                                style="margin-left: -16px; margin-right: -16px; margin-top: -16px;">
+                                <img src="SCC Homes/Agriculture Lands/image-2.png" alt="Property Image" class="img-fluid"
+                                    style="width: 100%; height: 200px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+                                <span class="badge position-absolute"
+                                    style="top: 10px; right: 10px; background-color: #4AA8FF; color: #FFFFFF; font-size: 10px; padding: 4px 8px; border-radius: 4px;">Irrigated land</span>
+                            </div>
+
+                            <!-- Location Row -->
+                            <div class="d-flex align-items-center mt-3" style="gap: 8px;">
+                                <img src="SCC Homes/Vector.png" alt="Location Icon" style="width: 14px; height: 14px;">
+                                <span style="font-size: 14px; font-weight: 600; color: #000000;">Anna Nagar,
+                                    Chennai</span>
+                            </div>
+
+                            <!-- Property Specs Row -->
+                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                <div class="d-flex align-items-center" style="gap: 6px;">
+                                    <img src="SCC Homes/selection 1.png" alt="Floorplan Icon"
+                                        style="width: 14px; height: 14px;">
+                                    <span style="font-size: 13px; font-weight: 500; color: #444444;">350 - 800
+                                        Sqft</span>
+                                </div>
+                                
+                            </div>
+
+                            <!-- Price Information -->
+                            <div class="mt-2 mb-2"
+                                style="font-size: 16px; font-weight: 700; color: #000000; text-align: start;">
+                                ₹35.57 L - 38.61 L <span style="font-size: 12px; font-weight: 400; color: #888888;">(Per Acre)</span>
+                            </div>
+                            <hr>
+                            
+
+                            <!-- CTA Button -->
+                            <div class="mt-3 text-start">
+                                <button class="btn btn-primary w-50"
+                                    style="border-radius: 6px; font-size: 14px; font-weight: 600; background-color: #4AA8FF; border: none;">View
+                                    Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property Card 8 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card shadow-sm"
+                            style="width: auto; border-radius: 12px; padding: 16px; background-color: #FFFFFF;">
+                            <!-- Top Section: Property Image -->
+                            <div class="position-relative"
+                                style="margin-left: -16px; margin-right: -16px; margin-top: -16px;">
+                                <img src="SCC Homes/Agriculture Lands/image-5.png" alt="Property Image" class="img-fluid"
+                                    style="width: 100%; height: 200px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+                                <span class="badge position-absolute"
+                                    style="top: 10px; right: 10px; background-color: #4AA8FF; color: #FFFFFF; font-size: 10px; padding: 4px 8px; border-radius: 4px;">Wetland</span>
+                            </div>
+
+                            <!-- Location Row -->
+                            <div class="d-flex align-items-center mt-3" style="gap: 8px;">
+                                <img src="SCC Homes/Vector.png" alt="Location Icon" style="width: 14px; height: 14px;">
+                                <span style="font-size: 14px; font-weight: 600; color: #000000;">Anna Nagar,
+                                    Chennai</span>
+                            </div>
+
+                            <!-- Property Specs Row -->
+                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                <div class="d-flex align-items-center" style="gap: 6px;">
+                                    <img src="SCC Homes/selection 1.png" alt="Floorplan Icon"
+                                        style="width: 14px; height: 14px;">
+                                    <span style="font-size: 13px; font-weight: 500; color: #444444;">350 - 800
+                                        Sqft</span>
+                                </div>
+                                
+                            </div>
+
+                            <!-- Price Information -->
+                            <div class="mt-2 mb-2"
+                                style="font-size: 16px; font-weight: 700; color: #000000; text-align: start;">
+                                ₹35.57 L - 38.61 L <span style="font-size: 12px; font-weight: 400; color: #888888;">(Per Acre)</span>
+                            </div>
+                            <hr>
+
+
+                            <!-- CTA Button -->
+                            <div class="mt-3 text-start">
+                                <button class="btn btn-primary w-50"
+                                    style="border-radius: 6px; font-size: 14px; font-weight: 600; background-color: #4AA8FF; border: none;">View
+                                    Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property Card 9 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card shadow-sm"
+                            style="width: auto; border-radius: 12px; padding: 16px; background-color: #FFFFFF;">
+                            <!-- Top Section: Property Image -->
+                            <div class="position-relative"
+                                style="margin-left: -16px; margin-right: -16px; margin-top: -16px;">
+                                <img src="SCC Homes/Agriculture Lands/image-8.png" alt="Property Image" class="img-fluid"
+                                    style="width: 100%; height: 200px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px;">
+                                <span class="badge position-absolute"
+                                    style="top: 10px; right: 10px; background-color: #4AA8FF; color: #FFFFFF; font-size: 10px; padding: 4px 8px; border-radius: 4px;">Irrigated land</span>
+                            </div>
+
+                            <!-- Location Row -->
+                            <div class="d-flex align-items-center mt-3" style="gap: 8px;">
+                                <img src="SCC Homes/Vector.png" alt="Location Icon" style="width: 14px; height: 14px;">
+                                <span style="font-size: 14px; font-weight: 600; color: #000000;">Anna Nagar,
+                                    Chennai</span>
+                            </div>
+
+                            <!-- Property Specs Row -->
+                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                <div class="d-flex align-items-center" style="gap: 6px;">
+                                    <img src="SCC Homes/selection 1.png" alt="Floorplan Icon"
+                                        style="width: 14px; height: 14px;">
+                                    <span style="font-size: 13px; font-weight: 500; color: #444444;">350 - 800
+                                        Sqft</span>
+                                </div>
+                                
+                            </div>
+
+                            <!-- Price Information -->
+                            <div class="mt-2 mb-2"
+                                style="font-size: 16px; font-weight: 700; color: #000000; text-align: start;">
+                                ₹35.57 L - 38.61 L <span style="font-size: 12px; font-weight: 400; color: #888888;">(Per Acre)</span>
+                            </div>
+                            <hr>
+
+                            <!-- CTA Button -->
+                            <div class="mt-3 text-start">
+                                <button class="btn btn-primary w-50"
+                                    style="border-radius: 6px; font-size: 14px; font-weight: 600; background-color: #4AA8FF; border: none;">View
+                                    Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" style="max-width: 1600px; margin: 0 auto; margin-bottom: 80px;">
+        <div class="container">
+            <h2 class="faq-heading text-center">Want to know more about property?</h2>
+            <p class="faq-subtext text-center">At eu lobortis pretium tincidunt amet lacus ut aenean aliquet.</p>
+    
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-10">
+                    <div class="faq-container">
+                        <!-- FAQ Item 1 (Expanded by default) -->
+                        <div class="faq-item active">
+                            <button class="faq-button d-flex justify-content-between align-items-center w-100">
+                                <span class="faq-number">01</span>
+                                <span class="faq-question flex-grow-1">What is the first step in buying a home?</span>
+                                <span class="faq-toggle"></span>
+                            </button>
+                            <div class="faq-answer">
+                                The first step is to get pre-approved for a mortgage to understand your budget and
+                                improve your chances when making an offer.
+                            </div>
+                        </div>
+    
+                        <!-- FAQ Item 2 -->
+                        <div class="faq-divider"></div>
+                        <div class="faq-item">
+                            <button class="faq-button d-flex justify-content-between align-items-center w-100">
+                                <span class="faq-number">02</span>
+                                <span class="faq-question flex-grow-1">What costs should I expect besides the purchase
+                                    price?</span>
+                                <span class="faq-toggle"></span>
+                            </button>
+                            <div class="faq-answer">
+                                Additional costs include property taxes, insurance, maintenance, and closing costs.
+                            </div>
+                        </div>
+    
+                        <!-- FAQ Item 3 -->
+                        <div class="faq-divider"></div>
+                        <div class="faq-item">
+                            <button class="faq-button d-flex justify-content-between align-items-center w-100">
+                                <span class="faq-number">03</span>
+                                <span class="faq-question flex-grow-1">What is a home inspection, and do I need
+                                    one?</span>
+                                <span class="faq-toggle"></span>
+                            </button>
+                            <div class="faq-answer">
+                                A home inspection is a professional evaluation of the property's condition. It is highly
+                                recommended to identify potential issues.
+                            </div>
+                        </div>
+    
+                        <!-- FAQ Item 4 -->
+                        <div class="faq-divider"></div>
+                        <div class="faq-item">
+                            <button class="faq-button d-flex justify-content-between align-items-center w-100">
+                                <span class="faq-number">04</span>
+                                <span class="faq-question flex-grow-1">How much should I offer on a house?</span>
+                                <span class="faq-toggle"></span>
+                            </button>
+                            <div class="faq-answer">
+                                Your offer should be based on market research, comparable sales, and your budget.
+                            </div>
+                        </div>
+    
+                        <!-- FAQ Item 5 -->
+                        <div class="faq-divider"></div>
+                        <div class="faq-item">
+                            <button class="faq-button d-flex justify-content-between align-items-center w-100">
+                                <span class="faq-number">05</span>
+                                <span class="faq-question flex-grow-1">Do I need to make repairs before selling?</span>
+                                <span class="faq-toggle"></span>
+                            </button>
+                            <div class="faq-answer">
+                                Repairs can increase your home's value and appeal, but it depends on the market and
+                                buyer expectations.
+                            </div>
+                        </div>
+                        <div class="faq-divider" style="margin-top: 16px;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <div class="cta-banner-wrapper">
+        <div class="cta-banner-container">
+            <div class="row align-items-center bg-light-blue rounded-0 p-5">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="mb-4">
+                        <span class="fw-bold">Find your</span>
+                        <span class="fw-bold text-primary">dream home</span>
+                        <span class="fw-bold">today!</span>
+                    </h2>
+                    <p class="text-muted mb-4">Discover the perfect property tailored to your needs and preferences with
+                        our expert guidance.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="btn btn-outline-primary text-dark rounded-0 align-items-center gap-2">
+                            Contact Us
+                            <i><img src="SCC Homes/Group (3).png" alt="arrow" style="width: 12px; height: 15px;"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-primary text-dark rounded-0 d-flex align-items-center gap-2">
+                            Check Your Loan Eligibility
+                            <i><img src="SCC Homes/Group (3).png" alt="arrow"
+                                    style="width: 15px; height: 20px; padding: 2px;"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="SCC Homes/Group 1171274990.png" alt="City Illustration" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white mt-3">
+        <div class="container">
+            <div class="row">
+                <!-- Logo and Description -->
+                <div class="col-lg-3 mb-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="SCC Homes/image 712 (1) 1 (1).png" alt="SCC HOMES" class="me-2" height="50">
+                        <h4 class="mb-0 fw-bold"></h4>
+                    </div>
+                    <p class="text-white small fs-6">
+                        Aenean leo ligula, porttitor eu, consequat vitae, eleifend ac, enim. Aliquam lorem ante.
+                    </p>
+                </div>
+
+                <!-- Links -->
+                <div class="col-lg-3 mb-4">
+                    <h5 class="text-white mb-3">Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-primary text-decoration-none">About us</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Properties</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Property Details</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Information -->
+                <div class="col-lg-3 mb-4">
+                    <h5 class="text-white mb-3">Information</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Contact us</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">FAQ</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">404</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="col-lg-3 mb-4">
+                    <h5 class="text-white mb-3">Contact</h5>
+                    <ul class="list-unstyled mb-4">
+                        <li class="mb-2">
+                            <a href="tel:+919876543210" class="text-white text-decoration-none">+91 9876543210</a>
+                        </li>
+                        <li>
+                            <a href="mailto:example@gmail.com"
+                                class="text-white text-decoration-none">example@gmail.com</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex gap-2">
+                        <a href="#" class="btn btn-dark btn-sm border">
+                            <i class="bi bi-facebook text-white"></i>
+                        </a>
+                        <a href="#" class="btn btn-dark btn-sm border">
+                            <i class="bi bi-twitter-x text-white"></i>
+                        </a>
+                        <a href="#" class="btn btn-dark btn-sm border">
+                            <i class="bi bi-linkedin text-white"></i>
+                        </a>
+                        <a href="#" class="btn btn-dark btn-sm border">
+                            <i class="bi bi-vimeo text-white"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-top border-white mt-4 pt-3 pb-3">
+                <p class="text-center text-white mb-0 ">2024 ©SCC homes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Add JavaScript for FAQ interaction
+        document.addEventListener('DOMContentLoaded', function () {
+            const faqButtons = document.querySelectorAll('.faq-button');
+
+            faqButtons.forEach(button => {
+                button.addEventListener('click', function () {
+                    const faqItem = this.parentElement;
+                    const isActive = faqItem.classList.contains('active');
+
+                    // Close all FAQ items
+                    document.querySelectorAll('.faq-item').forEach(item => item.classList.remove('active'));
+
+                    // Toggle the clicked FAQ item
+                    if (!isActive) {
+                        faqItem.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
